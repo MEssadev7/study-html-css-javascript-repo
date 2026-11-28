@@ -37,7 +37,6 @@
 // }, 5);
 // console.log(result);
 
-
 // 9:- sort
 // method ka use array ko sort karne ke liye hota ha, ye method array ko change kar deta ha
 // assending or desscending be hota ha
