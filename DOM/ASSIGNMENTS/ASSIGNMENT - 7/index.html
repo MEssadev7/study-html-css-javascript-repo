@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="script.js" defer></script>
+    <style>
+      .completed {
+        text-decoration: line-through;
+        color: gray;
+      }
+    </style>
+  </head>
+  <body>
+    <h3>Task 1: Create Element Dynamically</h3>
+    <input type="text" id="itemInput" placeholder="Enter item" />
+
+    <button id="addBtn">Add Item</button>
+
+    <ul id="itemList"></ul>
+    <hr />
+
+    <h3>Task 2: Prevent Empty Items</h3>
+    <input type="text" id="productName" placeholder="Enter product" />
+
+    <button id="saveProduct">Add Product</button>
+
+    <ul id="shoppingList"></ul>
+    <hr />
+
+    <h3>Task 3: Delete Item (Event Delegation)</h3>
+    <input type="text" id="subjectField" placeholder="Enter subject" />
+
+    <button id="insertSubject">Add Subject</button>(it is delete when click on
+    subject you write in input)
+
+    <ul id="subjectContainer"></ul>
+    <hr />
+
+    <h3>Task 4: Mark Item as Completed</h3>
+    <input type="text" id="taskInput" placeholder="Enter your task" />
+
+    <button id="addTask">Add Task</button>
+
+    <ul id="taskList"></ul>
+
+    <hr />
+
+    <h3>Task 5: Clear All Items</h3>
+    <input type="text" id="bookInput" placeholder="Enter book name" />
+
+    <button id="addBook">Add Book</button>
+
+    <button id="clearBooks">Clear All</button>
+
+    <ul id="bookList"></ul>
+    <hr />
+
+    <h3>Task 6: Item Counter</h3>
+
+    <input type="text" id="movieInput" placeholder="Enter movie name" />
+
+    <button id="addMovie">Add Movie</button>
+
+    <button id="clearMovies">Clear All</button>
+
+    <ul id="movieList"></ul>
+
+    <p id="totalMovies">Total Items: 0</p>
+    <hr />
+  </body>
+</html>
